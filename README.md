@@ -28,6 +28,7 @@ coding since 2021, 5700+ registered accounts on HyfeCraft
 | [**NilHub**](https://github.com/Drozer19/NilHub) | Online catalogues for small businesses | Next.js, Express, MongoDB |
 
 **Open to** developer roles and commissions: plugins, bots and systems.
+
 **Learning:** AI, Rust, cloud and Kubernetes, modern web.
 
 <details>
